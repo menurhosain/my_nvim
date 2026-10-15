@@ -7,6 +7,7 @@ vim.api.nvim_create_autocmd("VimEnter", {
     require("nvim-treesitter").install({
       "css", "html", "php", "typescript", "tsx", "javascript",
       "solidity", "rust", "lua", "vim", "sql", "dockerfile",
+      "liquid", "json",
     })
   end,
 })

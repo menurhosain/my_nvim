@@ -53,6 +53,15 @@ for _, server in pairs(servers) do
   vim.lsp.config(server, opts);
 end
 
+-- Shopify Liquid LSP: bundled in shopify-cli (installed globally, not via mason)
+vim.lsp.config("theme_check", {
+  cmd = { "shopify", "theme", "language-server" },
+  root_markers = { ".theme-check.yml", ".shopifyignore", ".git" },
+  on_attach = require("user.lsp.handlers").on_attach,
+  capabilities = require("user.lsp.handlers").capabilities,
+})
+vim.lsp.enable("theme_check")
+
 require("mason-tool-installer").setup({
   ensure_installed = {
     "prettierd",
