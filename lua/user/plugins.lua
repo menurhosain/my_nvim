@@ -77,6 +77,9 @@ return packer.startup({
 		use { "JoosepAlviste/nvim-ts-context-commentstring" }
 		use { "numToStr/Comment.nvim" }
 
+		-- Markdown rendering inside the buffer
+		use { "MeanderingProgrammer/render-markdown.nvim" }
+
 		-- Git
 		use { "lewis6991/gitsigns.nvim" }
 		-- File explorer
